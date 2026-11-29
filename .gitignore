@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+*.log
+.env
+.env.*
+!.env.example
+service-account.json
+/.task-backup/
+/.agents/
+/.aws/
+/.codex/
